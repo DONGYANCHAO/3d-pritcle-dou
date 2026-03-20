@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+    background: #000;
+    color: #fff;
+}
+
+#container {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+
+/* 标题样式 */
+.title {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    font-size: 28px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #00ffff, #ff00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+    letter-spacing: 2px;
+}
+
+/* 颜色图例 */
+.color-legend {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 15px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.color-legend h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.gradient-bar {
+    width: 20px;
+    height: 150px;
+    background: linear-gradient(to top, #0066ff, #9933ff, #ff3366);
+    border-radius: 10px;
+    margin: 0 auto;
+}
+
+.legend-labels {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 150px;
+    position: absolute;
+    left: 50px;
+    top: 40px;
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* 数据提示 */
+.data-tooltip {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 15px 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: none;
+}
+
+.data-tooltip.active {
+    display: block;
+}
+
+.data-tooltip .label {
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.data-tooltip .value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00ffff;
+}
+
+/* 数据卡片 */
+.data-card {
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    min-width: 250px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.data-card.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.data-card h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #00ffff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+}
+
+.data-card .card-item {
+    margin-bottom: 15px;
+}
+
+.data-card .card-item .label {
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.data-card .card-item .value {
+    font-size: 16px;
+    color: #fff;
+}
+
+/* 控制面板 */
+.control-panel {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.control-panel h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.control-btn {
+    display: block;
+    width: 100%;
+    padding: 10px 20px;
+    margin-bottom: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.control-btn:hover {
+    background: rgba(0, 255, 255, 0.2);
+    border-color: #00ffff;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+}
+
+.control-btn.active {
+    background: rgba(0, 255, 255, 0.3);
+    border-color: #00ffff;
+}
+
+.control-btn:last-child {
+    margin-bottom: 0;
+}
